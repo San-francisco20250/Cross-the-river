@@ -1,0 +1,6 @@
+{
+  "name": "Save 10 Lives",
+  "description": "A suspenseful hand-drawn bridge weight prediction, risk, and rescue game where you guide 10 people safely across a fragile suspension bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
